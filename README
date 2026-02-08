@@ -1,0 +1,92 @@
+
+# 🩺 VitalMetrics - Biomarker Tracking App
+
+**Deine Biomarker. Deine Ernährung. Dein Fortschritt.**
+
+VitalMetrics ist eine Web-App für Sportler und gesundheitsbewusste Menschen, um Biomarker zu tracken und personalisierte Ernährungsempfehlungen zu erhalten.
+
+## 🚀 Features
+
+- ✅ **Biomarker-Tracking**: Ferritin, Vitamin D, B12, Magnesium, HbA1c
+- 📊 **Verlaufs-Visualisierung**: Interaktive Graphen mit Referenzwerten
+- 🥗 **Lebensmittel-Empfehlungen**: Basierend auf BLS 4.0
+- 📖 **Rezept-Datenbank**: Speziell auf Nährstoffdefizite abgestimmt
+- 🔒 **Datenschutz**: Alle Daten bleiben im Browser
+
+## 📦 Installation
+
+### Voraussetzungen
+- Node.js (Version 16 oder höher) - Download: https://nodejs.org
+
+### Schritt 1: Projekt entpacken
+Entpacke alle Dateien in einen Ordner `vitalmetrics/`
+
+### Schritt 2: Dependencies installieren
+```bash
+cd vitalmetrics
+npm install
+```
+
+### Schritt 3: App starten
+```bash
+npm start
+```
+
+Die App öffnet sich automatisch im Browser unter `http://localhost:3000`
+
+## 🛠️ Projekt-Struktur
+
+```
+vitalmetrics/
+├── public/
+│   └── index.html          # HTML-Template
+├── src/
+│   ├── App.js              # Hauptkomponente
+│   ├── index.js            # React Entry Point
+│   └── index.css           # Global Styles
+├── package.json            # Dependencies
+└── README.md              # Diese Datei
+```
+
+## 🎨 Tech Stack
+
+- **React 18** - UI Framework
+- **Recharts** - Daten-Visualisierung
+- **Lucide React** - Icons
+- **Tailwind CSS** - Styling (via CDN)
+
+## 📱 Verwendung
+
+1. **Dashboard**: Übersicht aller Biomarker
+2. **Eingabe**: Neue Messwerte hinzufügen
+3. **Verlauf**: Trends über Zeit visualisieren
+4. **Ernährung**: Passende Lebensmittel & Rezepte
+
+## 🚀 Deployment
+
+### Vercel (empfohlen)
+```bash
+npm install -g vercel
+vercel login
+vercel
+```
+
+### Netlify
+```bash
+npm run build
+# Ordner 'build/' via Netlify UI hochladen
+```
+
+## ⚠️ Disclaimer
+
+Diese App ersetzt keine ärztliche Beratung. Alle Referenzwerte dienen nur zu Informationszwecken.
+
+## 📧 Kontakt
+
+Entwickelt für Sportler und Gesundheitsbewusste.
+
+---
+
+**Version**: 1.0.0  
+**Lizenz**: Proprietary  
+**Erstellt**: Januar 2025
